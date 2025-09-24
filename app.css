@@ -1,0 +1,24 @@
+body {
+    color: #00c9b7;
+    background-color: #00c9b7;
+    /* font-size: 40px; */
+}
+
+.stApp {
+    background-color: #00c9b7;  /* Light gray background */
+    background-image: #00c9b7;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.stChatInput{
+    border-radius: 50px;
+    border: 2px solid #aaffdd;
+    background: #000080; 
+}
+.stChatInput > input{
+    border-radius: 50px;
+    border: 2px solid #aaffdd; 
+    background: #000080; 
+}
